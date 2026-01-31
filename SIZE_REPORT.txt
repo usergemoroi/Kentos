@@ -1,0 +1,100 @@
+=== GameBlaster Pro Decompilation - Size Report ===
+
+Sat Jan 31 14:34:04 UTC 2026
+
+Original APK Size:
+14M - ../GameBlaster
+
+=== Decompiled Source Code Breakdown ===
+
+1. Java Source Code (JADX Output):
+42M	app/src/main/java
+   Total Java files: 4395
+
+2. Smali Bytecode (Complete DEX representation):
+103M	app/src/main/smali
+   Total Smali files: 9032
+
+3. Resources (layouts, drawables, values, etc.):
+8.9M	app/src/main/res
+   Total resource files: 1039
+
+4. Native Libraries (.so files):
+4.3M	app/src/main/jniLibs
+   Total .so files: 2
+   - app/src/main/jniLibs/arm64-v8a/libBlackBox.so: 852K
+   - app/src/main/jniLibs/arm64-v8a/libclient.so: 3.5M
+
+5. Assets:
+92K	app/src/main/assets
+   - empty.jar: 1.5K
+   - junit.jar: 86K
+
+6. Kotlin Metadata:
+40K	app/src/main/kotlin
+
+7. AndroidManifest.xml:
+97K - app/src/main/AndroidManifest.xml
+
+=== Total Project Size ===
+157M	app/src/main
+
+=== Complete Project with Build Files ===
+157M	.
+
+=== Detailed Breakdown by Component ===
+
+103M	app/src/main/smali
+42M	app/src/main/java
+8.9M	app/src/main/res
+4.3M	app/src/main/jniLibs
+100K	app/src/main/AndroidManifest.xml
+92K	app/src/main/assets
+40K	app/src/main/kotlin
+
+=== File Count Summary ===
+
+Java files: 4395
+Smali files: 9032
+Resource files: 1039
+Total files: 14478
+
+=== Package Structure ===
+
+Main packages in Java source:
+app/src/main/java/android
+app/src/main/java/androidx
+app/src/main/java/black
+app/src/main/java/com
+app/src/main/java/kentos
+app/src/main/java/kotlin
+app/src/main/java/kotlinx
+app/src/main/java/me
+app/src/main/java/net
+app/src/main/java/okhttp3
+app/src/main/java/okio
+app/src/main/java/org
+app/src/main/java/p000a
+app/src/main/java/p007b
+app/src/main/java/p013c
+app/src/main/java/p014d
+app/src/main/java/p015e
+app/src/main/java/p016f
+app/src/main/java/p017g
+app/src/main/java/p018h
+app/src/main/java/p019i
+app/src/main/java/top
+
+=== Verification ===
+
+ All classes.dex files decompiled (3 DEX files)
+ All resources extracted
+ All native libraries included
+ All assets included
+ AndroidManifest.xml present
+ Build configuration files created
+
+=== Size Requirement Check ===
+
+Total decompiled source size: 119.06 MB
+✓ PASSED: Size requirement met (≥13 MB)
