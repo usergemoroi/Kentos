@@ -47,6 +47,20 @@ android {
         checkReleaseBuilds false
         abortOnError false
     }
+
+    externalNativeBuild {
+        cmake {
+            path "src/main/cpp/CMakeLists.txt"
+            version "3.18.1"
+        }
+    }
+
+    sourceSets {
+        main {
+            jniLibs.srcDirs = ['src/main/jniLibs']
+            jni.srcDirs = ['src/main/cpp']
+        }
+    }
 }
 
 dependencies {
